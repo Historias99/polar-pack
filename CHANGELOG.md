@@ -3,3 +3,4 @@
 - 2024-07-09: add CI workflow
 - 2024-07-09: add frontend skeleton
 - 2024-07-09: reduce contract size
+- 2024-07-10: refactor contract for gas efficiency
