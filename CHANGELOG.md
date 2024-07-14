@@ -8,3 +8,4 @@
 - 2024-07-13: reduce contract size
 - 2024-07-13: add events for tracking
 - 2024-07-13: add events for tracking
+- 2024-07-14: improve error handling in deploy script
