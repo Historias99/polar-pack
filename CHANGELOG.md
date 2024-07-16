@@ -10,3 +10,4 @@
 - 2024-07-13: add events for tracking
 - 2024-07-14: improve error handling in deploy script
 - 2024-07-14: add collection config
+- 2024-07-16: fix mint logic edge case
